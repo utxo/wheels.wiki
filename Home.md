@@ -1,4 +1,4 @@
-Wheels wiki: table of links to known payment channels work (most recent developments near top).
+Links to payment channels work (add most recent to top):
 
 [Micropayments for proxies - final project presentation video](https://www.youtube.com/watch?feature=player_embedded&v=nZkj4B34gSs)
 
