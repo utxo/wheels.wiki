@@ -17,7 +17,7 @@ jgarzik's payment channels [github](https://github.com/jgarzik/mcp)
 
 Peter Todd on hub-spoke payment channels [dev mail](http://sourceforge.net/p/bitcoin/mailman/message/33144746/)
 
-BitcoinJ - 'Working with micro-payment channels [tutorial](https://bitcoinj.github.io/working-with-micropayments) [development forum thread](https://bitcointalk.org/index.php?topic=244656.0)
+BitcoinJ - 'Working with micro-payment channels' [tutorial](https://bitcoinj.github.io/working-with-micropayments), project development [forum thread](https://bitcointalk.org/index.php?topic=244656.0)
 
 Bitcoin developer guide - [micro-payment channel](https://bitcoin.org/en/developer-guide#micropayment-channel)
 
