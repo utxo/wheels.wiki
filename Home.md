@@ -2,24 +2,23 @@ Links to payment channels work (add most recent to top):
 
 Micropayments for proxies - [final project presentation video](https://www.youtube.com/watch?feature=player_embedded&v=nZkj4B34gSs)
 
-NoRisk Wallet - [github code](https://github.com/baleato/bitcoin-hackathon)
-NoRisk Wallet - [Amsterdam hackathon author reddit comments](http://www.reddit.com/r/Bitcoin/comments/2ty6cj)
+NoRisk Wallet - [github code](https://github.com/baleato/bitcoin-hackathon),
+[Amsterdam hackathon author reddit comments](http://www.reddit.com/r/Bitcoin/comments/2ty6cj)
 
-Impulse - Bitpay payment channel [site](http://impulse.is/)
-Impulse - [specification document](http://impulse.is/impulse.pdf)
+Impulse - Bitpay payment channel [site](http://impulse.is/), [specification document](http://impulse.is/impulse.pdf)
 
 oleganza - [review of Impulse protocol](https://gist.github.com/oleganza/a155c0591262380982df)
 
-poolja (James Poole) (node.js) links microtx (channels and gateway)[github code](http://www.microtrx.com/code)
+poolja - (James Poole) microtx (channels and gateway)[node.js github code](http://www.microtrx.com/code)
 
 aakselrod - off-chain payment channels [git java library](https://github.com/aakselrod/libtxchain-java)
 
 jgarzik's payment channels [github](https://github.com/jgarzik/mcp)
 
-Peter Todd's on hub-spoke payment channels [dev mail](http://sourceforge.net/p/bitcoin/mailman/message/33144746/)
+Peter Todd on hub-spoke payment channels [dev mail](http://sourceforge.net/p/bitcoin/mailman/message/33144746/)
 
 BitcoinJ - 'Working with micro-payment channels [tutorial](https://bitcoinj.github.io/working-with-micropayments)
 
-Bitcoin developer guide -  [micro-payment channel](https://bitcoin.org/en/developer-guide#micropayment-channel)
+Bitcoin developer guide - [micro-payment channel](https://bitcoin.org/en/developer-guide#micropayment-channel)
 
 Bitcoin wiki - micro-payment channel [contract example](https://en.bitcoin.it/wiki/Contracts#Example_7:_Rapidly-adjusted_.28micro.29payments_to_a_pre-determined_party)
