@@ -17,3 +17,9 @@ Links to payment channels work (add most recent to top):
 [jgarzik's payment channels github](https://github.com/jgarzik/mcp)
 
 [Peter Todd's dev mail on hub-spoke payment channels.](http://sourceforge.net/p/bitcoin/mailman/message/33144746/)
+
+[BitcoinJ - tutorial 'Working with micro-payment channels](https://bitcoinj.github.io/working-with-micropayments)
+
+[Bitcoin developer guide -  micro-payment channel](https://bitcoin.org/en/developer-guide#micropayment-channel)
+
+[Bitcoin wiki - micro-payment channel contract example](https://en.bitcoin.it/wiki/Contracts#Example_7:_Rapidly-adjusted_.28micro.29payments_to_a_pre-determined_party)
