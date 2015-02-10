@@ -7,7 +7,7 @@ NoRisk Wallet - [github code](https://github.com/baleato/bitcoin-hackathon),
 
 Impulse - Bitpay payment channel [site](http://impulse.is/), [specification document](http://impulse.is/impulse.pdf)
 
-Strawpay - hub payment channels [site](http://www.strawpay.com/), [github](https://github.com/strawpay), [strom protocol](https://github.com/strawpay/strom)
+Strawpay - hub payment channels [site](http://www.strawpay.com/), [github](https://github.com/strawpay)
 
 oleganza - [review of Impulse protocol](https://gist.github.com/oleganza/a155c0591262380982df)
 
