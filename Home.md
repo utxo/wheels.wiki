@@ -1,4 +1,4 @@
-##Links to payment channels work (add most recent to top):
+####Links to payment channels work (add most recent to top):
 
 Micropayments for proxies Princeton - [final project presentation video](https://www.youtube.com/watch?feature=player_embedded&v=nZkj4B34gSs)
 
