@@ -5,6 +5,8 @@ Micropayments for proxies Princeton - [final project presentation video](https:/
 NoRisk Wallet - [github code](https://github.com/baleato/bitcoin-hackathon),
 [Amsterdam hackathon author reddit comments](http://www.reddit.com/r/Bitcoin/comments/2ty6cj)
 
+GreenAddress - [FAQ](https://greenaddress.it/en/faq/), [open source wallet](https://github.com/greenaddress/WalletCrx), [client-side redemption tool github](https://github.com/greenaddress/gentle)
+
 Impulse - Bitpay payment channel [site](http://impulse.is/), [specification document](http://impulse.is/impulse.pdf)
 
 Strawpay - hub payment channels [site](http://www.strawpay.com/), [github](https://github.com/strawpay)
