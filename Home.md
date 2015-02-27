@@ -9,9 +9,9 @@ GreenAddress - [FAQ](https://greenaddress.it/en/faq/), [open source wallet](http
 
 Impulse - Bitpay payment channel [site](http://impulse.is/), [specification document](http://impulse.is/impulse.pdf)
 
-Strawpay - hub payment channels [site](http://www.strawpay.com/), [github](https://github.com/strawpay)
-
 oleganza - [review of Impulse protocol](https://gist.github.com/oleganza/a155c0591262380982df)
+
+Strawpay - hub payment channels [site](http://www.strawpay.com/), [github](https://github.com/strawpay)
 
 poolja - (James Poole) microtx (channels and gateway) [node.js github code](http://www.microtrx.com/code)
 
