@@ -1,6 +1,7 @@
 ####Links to payment channels work (add most recent to top):
 
 Lightning Network - chained (off-chain) payment channels [SF Devs presentation slides](http://lightning.network/lightning-network.pdf)
+(Includes proposal for off-chain TX routing, using soft-forking hashed, time-locked contracts.)
 
 Micropayments for proxies Princeton - [final project presentation video](https://www.youtube.com/watch?feature=player_embedded&v=nZkj4B34gSs)
 
