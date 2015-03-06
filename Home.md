@@ -1,6 +1,6 @@
 ####Links to payment channels work (add most recent to top):
 
-Lightning Network - chained (off-chain) payment channels TXS routing protocol [SF devs seminar](https://www.youtube.com/watch?v=8zVzw912wPo)[slides](http://lightning.network/lightning-network.pdf) [White paper - draft](http://lightning.network/lightning-network-paper-DRAFT-0.5.pdf) 
+Lightning Network - chained (off-chain) payment channels TXS routing protocol [SF devs seminar](https://www.youtube.com/watch?v=8zVzw912wPo), [slides](http://lightning.network/lightning-network.pdf), [White paper - draft](http://lightning.network/lightning-network-paper-DRAFT-0.5.pdf) 
 
 Micropayments for proxies Princeton - [final project presentation video](https://www.youtube.com/watch?feature=player_embedded&v=nZkj4B34gSs)
 
