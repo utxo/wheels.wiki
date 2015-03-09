@@ -17,6 +17,8 @@ Strawpay - hub payment channels [site](http://www.strawpay.com/), [github](https
 
 poolja - (James Poole) microtx (channels and gateway) [node.js github code](http://www.microtrx.com/code)
 
+Amiko Pay - (cjp) (off-chain tx network routing concept) [website](http://cornwarecjp.github.io/amiko-pay/)
+
 aakselrod - off-chain payment channels [git java library](https://github.com/aakselrod/libtxchain-java)
 
 jgarzik's payment channels [github](https://github.com/jgarzik/mcp)
