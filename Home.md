@@ -1,6 +1,6 @@
 ####Links to payment channels work (add most recent to top):
 
-Lightning Network review summary - RustyReddit ozlabs.org [Part I](http://rusty.ozlabs.org/?p=450) [II](http://rusty.ozlabs.org/?p=462) [III] (http://rusty.ozlabs.org/?p=467)
+Lightning Network review - RustyReddit ozlabs.org [Part I](http://rusty.ozlabs.org/?p=450) [II](http://rusty.ozlabs.org/?p=462) [III] (http://rusty.ozlabs.org/?p=467)
 
 Lightning Network - chained (off-chain) payment channels TXS routing protocol [SF devs seminar](https://www.youtube.com/watch?v=8zVzw912wPo), [slides](http://lightning.network/lightning-network.pdf), [White paper - draft](http://lightning.network/lightning-network-paper-DRAFT-0.5.pdf) 
 
