@@ -2,6 +2,7 @@
 
 Streamium - pay-per-minute streaming using payment channels [site,](https://streamium.io/app/#/provider) [source github](https://github.com/streamium/paystream/)
 
+Uptrenda - peer-to-peer cryptocurrency exchange using payment channels [site,](http://uptrenda.com) [white paper](http://www.uptrenda.com/uptrenda.pdf)
 
 Lightning Network review - RustyReddit ozlabs.org [Part I](http://rusty.ozlabs.org/?p=450) [II](http://rusty.ozlabs.org/?p=462) [III] (http://rusty.ozlabs.org/?p=467) [IV tl;dr] (http://rusty.ozlabs.org/?p=477)
 
