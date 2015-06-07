@@ -1,5 +1,7 @@
 ####Links to payment channels work (add most recent to top):
 
+Blockstream - lightning development [mailing list](https://lists.blockstream.io/listinfo/lightning-dev)
+
 Streamium - pay-per-minute streaming using payment channels [site,](https://streamium.io/app/#/provider) [source github](https://github.com/streamium/paystream/)
 
 Uptrenda - peer-to-peer cryptocurrency exchange using payment channels [site,](http://uptrenda.com) [white paper](http://www.uptrenda.com/uptrenda.pdf)
