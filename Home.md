@@ -1,5 +1,7 @@
 ####Links to payment channels work (add most recent to top):
 
+Christian Decker and Roger Wattenhof [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels](http://www.tik.ee.ethz.ch/file/716b955c130e6c703fac336ea17b1670/duplex-micropayment-channels.pdf)
+
 Blockstream - lightning development [mailing list](https://lists.blockstream.io/listinfo/lightning-dev)
 
 Streamium - pay-per-minute streaming using payment channels [site,](https://streamium.io/app/#/provider) [source github](https://github.com/streamium/paystream/)
