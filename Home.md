@@ -1,6 +1,6 @@
 ####Links to payment channels work (add most recent to top):
 
-Thunder Network - java implementation hub-spoke lightningesque network [website](http://thunder.network/), github code(https://github.com/matsjj/thundernetwork)
+Thunder Network - java implementation hub-spoke lightningesque network [website](http://thunder.network/), [github code](https://github.com/matsjj/thundernetwork)
 
 Christian Decker and Roger Wattenhof [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels](http://www.tik.ee.ethz.ch/file/716b955c130e6c703fac336ea17b1670/duplex-micropayment-channels.pdf)
 
