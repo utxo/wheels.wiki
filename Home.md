@@ -2,7 +2,7 @@
 
 Thunder Network - java implementation hub-spoke lightningesque network [website](http://thunder.network/), [github code](https://github.com/matsjj/thundernetwork)
 
-Blockstream - Rusty Russell alpha code released [github]()
+Blockstream - Rusty Russell's strawman protocol for lightning development [github](https://github.com/ElementsProject/lightning)
 
 Christian Decker and Roger Wattenhof [A Fast and Scalable Payment Network with Bitcoin Duplex Micropayment Channels](http://www.tik.ee.ethz.ch/file/716b955c130e6c703fac336ea17b1670/duplex-micropayment-channels.pdf)
 
