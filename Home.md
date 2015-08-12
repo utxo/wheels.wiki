@@ -1,5 +1,7 @@
 ####Links to payment channels work (add most recent to top):
 
+Hashplex - python Lightning Network implementation (partial) [github code](https://github.com/hashplex/Lightning)
+
 Thunder Network - java implementation hub-spoke lightningesque network [website](http://thunder.network/), [github code](https://github.com/matsjj/thundernetwork)
 
 Blockstream - Rusty Russell's strawman protocol for lightning development [github](https://github.com/ElementsProject/lightning)
